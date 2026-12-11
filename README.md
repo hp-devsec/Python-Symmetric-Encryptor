@@ -43,4 +43,4 @@ python main.py
 
 Security Note
 
-For educational and demonstration purposes, this script uses a static, hardcoded Fernet key so that encrypted messages can be decrypted across separate runs without external file storage. In a production environment, cryptographic keys should be generated dynamically using Fernet.generate_key(), rotated regularly, and stored securely outside the source code (such as in environment variables).
+For educational and demonstration purposes, this script uses a static, hardcoded Fernet key so that encrypted messages can be decrypted across separate runs without external file storage. In a buisness environment, cryptographic keys should be generated dynamically using Fernet.generate_key(), rotated regularly, and stored securely outside the source code (such as in environment variables).
